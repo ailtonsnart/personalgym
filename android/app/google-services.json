@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "191039614975",
+    "project_id": "personalgym-1257d",
+    "storage_bucket": "personalgym-1257d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:191039614975:android:2d9c2e53c5a57a3cfec1ca",
+        "android_client_info": {
+          "package_name": "com.example.personalgym"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "191039614975-l5u8knp37jn9p9ligpm4p4sql294qrba.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0jgw91eMMoUfrdg16KZyp7XvzAyvvLaM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "191039614975-l5u8knp37jn9p9ligpm4p4sql294qrba.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "191039614975-84aeute05hdbpbvhgdccmt8pegolatmr.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.personalgym"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
